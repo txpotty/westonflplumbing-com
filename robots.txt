@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://westonflplumbing.com/sitemap.xml
